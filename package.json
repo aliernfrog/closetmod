@@ -8,11 +8,11 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "discord.js": "^14.27.0",
-    "dotenv": "^17.4.2",
-    "mongoose": "^9.8.1"
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "mongoose": "^9.13.2"
   },
   "overrides": {
-    "undici": "6.27.0"
+    "undici": "6.29.2"
   }
 }
